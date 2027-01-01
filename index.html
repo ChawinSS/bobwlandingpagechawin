@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel Ops Hub</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --purple: #7c3aed;
+      --green: #16a34a;
+      --orange: #ea580c;
+      --teal: #0d9488;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .container {
+      max-width: 1060px;
+      width: 100%;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+    .tool-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 24px;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+    .tool-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+    }
+    .icon-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      margin-bottom: 16px;
+    }
+    .icon-blue { background: #eff6ff; color: var(--accent); }
+    .icon-purple { background: #f5f3ff; color: var(--purple); }
+    .icon-green { background: #f0fdf4; color: var(--green); }
+    .icon-orange { background: #fff7ed; color: var(--orange); }
+    .icon-teal { background: #f0fdfa; color: var(--teal); }
+    .tool-card h2 {
+      margin: 0 0 8px;
+      font-size: 19px;
+    }
+    .tool-card p {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    .tool-card:hover .cta {
+      color: var(--accent-hover);
+    }
+    .footer-note {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Daily Operations Hub</h1>
+      <p class="subtitle">Select a tool below to open it in a new tab.</p>
+    </div>
+
+    <div class="grid">
+      <a href="https://chawinss.github.io/bobwdaily-check/" target="_blank" rel="noopener noreferrer" class="tool-card">
+        <div>
+          <div class="icon-badge icon-blue">📋</div>
+          <h2>Mews Daily Room Board</h2>
+          <p>Drop your Mews Reservation Report (.xlsx) and paste Breezeway tasks to track departures, arrivals, turnovers, cleaning assignments, and extra products.</p>
+        </div>
+        <span class="cta">Open Room Board ↗</span>
+      </a>
+
+      <a href="https://chawinss.github.io/Intercomesummarycase/" target="_blank" rel="noopener noreferrer" class="tool-card">
+        <div>
+          <div class="icon-badge icon-purple">💬</div>
+          <h2>Intercom Ticket Parser</h2>
+          <p>Paste raw Intercom tickets to extract room number, confirmation number, ticket ID, issue summary, and required action into a ready-to-copy "/" format.</p>
+        </div>
+        <span class="cta">Open Ticket Parser ↗</span>
+      </a>
+
+      <a href="https://chawinss.github.io/airbnbreviwaboutyouresponse/" target="_blank" rel="noopener noreferrer" class="tool-card">
+        <div>
+          <div class="icon-badge icon-green">⭐</div>
+          <h2>Reviews about you Response Templates</h2>
+          <p>Generate warm, natural Bob W replies tailored to the topics guests mentioned (room, cleanliness, check-in, location, staff, and German DE).</p>
+        </div>
+        <span class="cta">Open Response Templates ↗</span>
+      </a>
+
+      <a href="https://chawinss.github.io/airbnbtemplatebyyou/" target="_blank" rel="noopener noreferrer" class="tool-card">
+        <div>
+          <div class="icon-badge icon-orange">✍️</div>
+          <h2>Reviews by you Response Templates</h2>
+          <p>Quickly generate guest review templates with the right pronouns (He / She / They) by entering the guest name and clicking Activate.</p>
+        </div>
+        <span class="cta">Open Review Templates ↗</span>
+      </a>
+
+      <a href="https://chawinss.github.io/linnencalculation-/" target="_blank" rel="noopener noreferrer" class="tool-card">
+        <div>
+          <div class="icon-badge icon-teal">🧺</div>
+          <h2>Elis Linen Order Calculator</h2>
+          <p>Paste Mews occupancy reports, pick your delivery date range, and calculate exact Elis orders with 1:2:4:2:2:1 ratios and pack-size rounding.</p>
+        </div>
+        <span class="cta">Open Linen Calculator ↗</span>
+      </a>
+    </div>
+
+    <div class="footer-note">
+      Each tool opens in a new browser tab.
+    </div>
+  </div>
+</body>
+</html>
